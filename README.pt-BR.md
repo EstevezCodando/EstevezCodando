@@ -1,6 +1,6 @@
 # Jean Estevez
 
-**Engenheiro de Software e Cientista de Dados · Especialista em IA na TAESA**
+**Engenheiro de Software e Cientista de Dados · Engenheiro de Contexto Baseado em Dados · Especialista em IA na TAESA**
 
 [English](README.md) · [LinkedIn](https://www.linkedin.com/in/alvarezj)
 
@@ -24,7 +24,7 @@ Atualmente trabalho na TAESA como especialista em IA, aplicando dados e intelig�
 Projeto sistemas de IA para dados e documentos do setor elétrico, com foco em precisão e respostas verificáveis.
 - **Geração aumentada por recuperação (RAG):** construo o fluxo completo, da ingestão e divisão dos documentos em *chunks* à recuperação e à resposta fundamentada.
 - **Fine-tuning:** adapto modelos ao vocabulário e às tarefas do domínio.
-- **Engenharia de contexto:** estruturo instruções, conhecimento do domínio e evidências recuperadas para tornar as respostas mais precisas.
+- **Engenharia de contexto baseada em dados:** seleciono, estruturo e valido os dados, as instruções e o conhecimento do domínio que chegam ao modelo, para tornar as respostas mais precisas e rastreáveis.
 - **Consultas estruturadas em bancos de dados:** conecto modelos a bancos de dados, para que os números venham de consultas e não da memória do modelo.
 - **Validação de chunks e rastreabilidade:** verifico a integridade e a relevância de cada trecho e ligo cada resposta ao documento de origem.
 

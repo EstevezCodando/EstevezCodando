@@ -1,6 +1,6 @@
 # Jean Estevez
 
-**Software Engineer and Data Scientist · AI Specialist at TAESA**
+**Software Engineer and Data Scientist · Data-Driven Context Engineer · AI Specialist at TAESA**
 
 [Português](README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/alvarezj)
 
@@ -26,7 +26,7 @@ I currently work at TAESA as an AI specialist, applying data and artificial inte
 I design AI systems for power sector data and documents, with a focus on accuracy and verifiable answers.
 - **Retrieval-augmented generation (RAG):** I build the full flow, from document ingestion and chunking to retrieval and grounded answers.
 - **Fine-tuning:** I adapt models to the vocabulary and tasks of the domain.
-- **Context engineering:** I structure instructions, domain knowledge and retrieved evidence to make answers more precise.
+- **Data-driven context engineering:** I select, structure and validate the data, instructions and domain knowledge that reach the model, to make answers more precise and traceable.
 - **Structured database queries:** I connect models to databases, so figures come from queries and not from the model's memory.
 - **Chunk validation and traceability:** I check the integrity and relevance of each chunk and link every answer to its source document.
 
