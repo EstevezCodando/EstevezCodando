@@ -49,6 +49,7 @@ Projeto sistemas de IA para dados e documentos do setor elétrico, com foco em p
 | Projeto | O que mostra |
 |---|---|
 | [**Cavuca**](https://github.com/EstevezCodando/Cavuca) | Biblioteca Python para extração de dados da web, crawlers e servidor MCP para clientes de IA. Construída sobre o [Scrapling](https://github.com/D4Vinci/Scrapling); acrescentei extração por esquema com validação de campos, novas tentativas em falhas temporárias e documentação em português |
+| [**data-science-field-guide**](https://github.com/EstevezCodando/data-science-field-guide) [![CI](https://github.com/EstevezCodando/data-science-field-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/data-science-field-guide/actions/workflows/ci.yml) | Decisões de ciência de dados organizadas por problema, da limpeza e das métricas ao vazamento de dados e à validação espacial. Cada ficha tem um experimento que qualquer pessoa pode rodar, testado no CI. Em inglês e português |
 | [**rj-energy-datalake**](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake) | Coleta, versionamento e validação de dados oficiais de energia elétrica do Rio de Janeiro |
 | [**localizacao-galpoes-milp**](https://github.com/EstevezCodando/localizacao-galpoes-milp) | Localização de galpões com programação inteira mista e heurísticas, usando dados abertos brasileiros |
 | [**capacidade_produtiva**](https://github.com/EstevezCodando/capacidade_produtiva) | Indicadores e relatórios operacionais com FastAPI, PostgreSQL e TypeScript |
