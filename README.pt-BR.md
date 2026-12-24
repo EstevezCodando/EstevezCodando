@@ -21,7 +21,12 @@ Atualmente trabalho na TAESA como especialista em IA, aplicando dados e intelig�
 - **Data storytelling:** transformo resultados em insights claros, com fontes e limitações declaradas, para apoiar decisões.
 
 **Inteligência artificial**
-- **IA para o setor elétrico:** aplico IA a dados e documentos do setor, com respostas rastreáveis até a fonte.
+Projeto sistemas de IA para dados e documentos do setor elétrico, com foco em precisão e respostas verificáveis.
+- **Geração aumentada por recuperação (RAG):** construo o fluxo completo, da ingestão e divisão dos documentos em *chunks* à recuperação e à resposta fundamentada.
+- **Fine-tuning:** adapto modelos ao vocabulário e às tarefas do domínio.
+- **Engenharia de contexto:** estruturo instruções, conhecimento do domínio e evidências recuperadas para tornar as respostas mais precisas.
+- **Consultas estruturadas em bancos de dados:** conecto modelos a bancos de dados, para que os números venham de consultas e não da memória do modelo.
+- **Validação de chunks e rastreabilidade:** verifico a integridade e a relevância de cada trecho e ligo cada resposta ao documento de origem.
 
 **Nuvem e ambiente local:** opero essas cargas no Google Cloud Platform (GCP) e em ambiente local com Docker.
 
@@ -32,7 +37,7 @@ Atualmente trabalho na TAESA como especialista em IA, aplicando dados e intelig�
 | **Linguagens** | Python, SQL, Java, TypeScript |
 | **Engenharia de dados** | PostgreSQL, PostGIS, DuckDB, Parquet, pipelines ETL/ELT, data lakes |
 | **Ciência de dados** | Jupyter, scikit-learn, classificação, clusterização, feature engineering, OR-Tools |
-| **Inteligência artificial** | Agentes com LLM e uso de ferramentas, geração aumentada por recuperação (RAG), Amazon Bedrock |
+| **Inteligência artificial** | RAG, fine-tuning, engenharia de contexto, agentes com LLM e uso de ferramentas, consultas estruturadas em bancos de dados, validação de chunks, Amazon Bedrock |
 | **Geoespacial** | QGIS, plugins para QGIS, regras espaciais, validação topológica |
 | **DevOps e nuvem** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |

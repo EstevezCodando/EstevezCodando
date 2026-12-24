@@ -23,7 +23,12 @@ I currently work at TAESA as an AI specialist, applying data and artificial inte
 - **Data storytelling:** I turn results into clear insights, with sources and limitations stated, to support decisions.
 
 **Artificial intelligence**
-- **AI for the power sector:** I apply AI to power sector data and documents, keeping answers traceable to their sources.
+I design AI systems for power sector data and documents, with a focus on accuracy and verifiable answers.
+- **Retrieval-augmented generation (RAG):** I build the full flow, from document ingestion and chunking to retrieval and grounded answers.
+- **Fine-tuning:** I adapt models to the vocabulary and tasks of the domain.
+- **Context engineering:** I structure instructions, domain knowledge and retrieved evidence to make answers more precise.
+- **Structured database queries:** I connect models to databases, so figures come from queries and not from the model's memory.
+- **Chunk validation and traceability:** I check the integrity and relevance of each chunk and link every answer to its source document.
 
 **Cloud and local:** I run these workloads on Google Cloud Platform (GCP) and in local environments with Docker.
 
@@ -34,7 +39,7 @@ I currently work at TAESA as an AI specialist, applying data and artificial inte
 | **Languages** | Python, SQL, Java, TypeScript |
 | **Data engineering** | PostgreSQL, PostGIS, DuckDB, Parquet, ETL/ELT pipelines, data lakes |
 | **Data science** | Jupyter, scikit-learn, classification, clustering, feature engineering, OR-Tools |
-| **Artificial intelligence** | LLM agents with tool use, retrieval-augmented generation (RAG), Amazon Bedrock |
+| **Artificial intelligence** | RAG, fine-tuning, context engineering, LLM agents with tool use, structured database queries, chunk validation, Amazon Bedrock |
 | **Geospatial** | QGIS, QGIS plugins, spatial rules, topological validation |
 | **DevOps and cloud** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |
