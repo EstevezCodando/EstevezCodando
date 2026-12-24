@@ -6,24 +6,25 @@
 
 Trabalho na TAESA como especialista em IA, aplicando dados e inteligência artificial ao setor elétrico brasileiro. Atuo da coleta das fontes à resposta que chega a quem decide. A formação em física orienta a análise, e a engenharia de software sustenta as pipelines.
 
-> Boa parte do meu trabalho está em repositórios privados. Os métodos e números abaixo vêm de projetos públicos, com link para conferência.
+> Boa parte do meu trabalho está em repositórios privados. Os exemplos com link abaixo vêm de projetos públicos.
 
 ## Como trabalho em cada área
 
 ### RAG e recuperação de informação
 
-Construo sistemas de perguntas e respostas sobre documentos em português: normas, atos regulatórios e relatórios. Cada técnica é comparada com uma base simples antes de ser adotada. Os números são do [benchmark com 931 atos da ANEEL](https://github.com/EstevezCodando/rag_cookbook-ptbr); *hit@1* é a fração de perguntas em que o documento certo aparece em primeiro lugar.
+Construo sistemas de perguntas e respostas sobre documentos técnicos e normativos em português. Cada técnica é comparada com uma base simples antes de ser adotada.
 
-| Etapa | Como faço | O que medi |
+| Etapa | Como faço | Por quê |
 |---|---|---|
-| **Divisão do texto** | Por estrutura da norma (artigo, parágrafo, inciso), com o caput repetido em cada trecho | hit@1 de 0,38 para 0,52 em relação a blocos fixos de 200 palavras |
-| **Busca híbrida** | BM25 para números e siglas, embeddings multilíngues (E5, Cohere) para significado, fusão por RRF | Dar peso maior aos embeddings piorou o hit@10 neste acervo |
-| **Reranking** | Cross-encoders (mMiniLM, BGE-reranker-v2-m3) sobre os 20 primeiros candidatos | hit@1 de 0,38 para 0,53 com perguntas curtas; com consultas longas, o mMiniLM piorou o resultado |
-| **Expansão da consulta** | HyDE e múltiplas consultas, só quando o teste justifica | O HyDE derrubou a busca por embeddings de 0,38 para 0,27: inventava prazos e valores |
-| **Grafo de normas** | Relações de alteração e revogação extraídas por regras, sem LLM | "Qual ato alterou X?": acerto de 56% para 71% |
-| **Resposta citada** | Citação literal obrigatória, conferida por código, e recusa quando falta base | Respostas com trecho literal passaram de 10% para 72%, sem perda detectável de acerto |
+| **Divisão do texto** | Pela estrutura do documento (seção, artigo, parágrafo), com o contexto do item superior repetido em cada trecho | Um trecho isolado precisa fazer sentido sozinho |
+| **Busca híbrida** | BM25 e embeddings multilíngues (E5, Cohere), com fusão por RRF | BM25 acerta números e siglas; embeddings acertam o significado |
+| **Reranking** | Cross-encoders (mMiniLM, BGE-reranker-v2-m3) sobre os primeiros candidatos | Reordena com mais precisão, mas o efeito depende do tipo de pergunta e precisa ser medido |
+| **Expansão da consulta** | HyDE e múltiplas consultas, só quando o teste justifica | O texto hipotético pode inventar detalhes e desviar a busca |
+| **Grafo de documentos** | Relações de alteração, revogação e referência, extraídas por regras | Responde a perguntas que ligam documentos, como "o que alterou este texto?" |
+| **Versão vigente** | Metadados de data e situação em cada trecho | Evita responder com um texto já substituído |
+| **Resposta citada** | Citação literal conferida por código, e recusa quando falta base | Permite verificar a resposta na fonte |
 
-**Diagnóstico:** com o documento certo entre os cinco trechos recuperados, 82% das respostas estavam corretas; sem ele, 15%. Por isso, otimizo a recuperação antes de trocar o modelo.
+**Diagnóstico:** separo a falha de recuperação da falha de geração. Se o trecho certo não chega ao modelo, trocar o modelo não resolve.
 
 ### Agentes, contexto e consultas a bancos de dados
 
@@ -31,19 +32,19 @@ Construo sistemas de perguntas e respostas sobre documentos em português: norma
 - **Números por SQL:** o modelo escreve a consulta, e o servidor a executa em modo somente leitura. Cálculos e conversões ficam no SQL, não no texto gerado.
 - **Engenharia de contexto:** o modelo recebe o dicionário de dados oficial, as regras de negócio e apenas as tabelas e os trechos necessários.
 - **Segurança:** conteúdo coletado é tratado como dado, nunca como instrução, para conter *prompt injection*.
-- **RAG ou fine-tuning:** uso RAG para conhecimento que muda. Nas resoluções normativas que analisei, cerca de 31% dos trechos já estavam superados ou revogados, e um modelo ajustado com eles aprenderia regras sem validade. Fine-tuning faz sentido para habilidades estáveis, como classificar e extrair campos.
+- **RAG ou fine-tuning:** uso RAG para conhecimento que muda e precisa de fonte. Fine-tuning faz sentido para habilidades estáveis, como classificar, extrair campos e seguir um formato.
 
 ### Avaliação de IA
 
 - **Métricas por etapa:** hit@k, MRR e nDCG na recuperação; correção, recusa e fidelidade da citação na resposta.
-- **Incerteza correta:** trechos do mesmo documento não são independentes. Em [um estudo com atos da ANEEL e relatórios da TAESA](https://github.com/EstevezCodando/Chunking-proof-LLM), intervalos de 95% que ignoravam isso continham o valor real em apenas 25% a 60% das vezes. Reamostro por documento e comparo sistemas nas mesmas perguntas.
+- **Incerteza correta:** trechos do mesmo documento não são independentes, e ignorar isso gera intervalos de confiança estreitos demais. Reamostro por documento e comparo sistemas nas mesmas perguntas.
 - **Regressão:** os erros corrigidos com resposta conhecida viram casos de teste permanentes.
 
 ### Engenharia de dados
 
 - **Camadas:** bruto imutável, tratado e pronto para uso (bronze, silver e gold). Uma versão só é promovida se passar em todas as verificações críticas; se falhar, vai para quarentena, e a anterior continua ativa.
 - **Coleta incremental:** hash SHA-256 e manifesto de versões identificam o que mudou. Falhas têm novas tentativas com espera progressiva, e uma fonte fora do ar não interrompe as demais.
-- **Qualidade com sentido físico:** no [data lake de energia do RJ](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake), a API do ONS publicava zero nos intervalos ainda não consolidados, e uma hora de 6.300 MW virava 3.100 MW. O zero passou a ser tratado como ausência de dado, com teste de regressão.
+- **Qualidade com sentido físico:** uma API publicava zero nos intervalos ainda não consolidados, o que cortava pela metade a média da última hora. O zero passou a ser tratado como ausência de dado, com teste de regressão.
 - **Armazenamento e consulta:** Parquet comprimido e particionado por ano, consultado com DuckDB direto no S3. No FlexIA, 8,9 GB viraram 2,95 GB, com 415 milhões de registros; 3,7 GB eram arquivos duplicados.
 
 ### Ciência de dados e otimização
@@ -86,7 +87,6 @@ Construo sistemas de perguntas e respostas sobre documentos em português: norma
 |---|---|
 | [**Cavuca**](https://github.com/EstevezCodando/Cavuca) | Biblioteca Python para extração de dados da web, crawlers e servidor MCP para clientes de IA. Construída sobre o [Scrapling](https://github.com/D4Vinci/Scrapling); acrescentei extração por esquema com validação de campos, novas tentativas em falhas temporárias e documentação em português |
 | [**data-science-field-guide**](https://github.com/EstevezCodando/data-science-field-guide) [![CI](https://github.com/EstevezCodando/data-science-field-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/data-science-field-guide/actions/workflows/ci.yml) | Decisões de ciência de dados organizadas por problema, da limpeza e das métricas ao vazamento de dados e à validação espacial. Cada ficha tem um experimento que qualquer pessoa pode rodar, testado no CI. Em inglês e português |
-| [**rag_cookbook-ptbr**](https://github.com/EstevezCodando/rag_cookbook-ptbr) | Guia de RAG em português com benchmark sobre atos da ANEEL: chunking, busca híbrida, reranking, grafos, citação e avaliação com intervalos de confiança. Parte do conteúdo adapta materiais de terceiros, creditados no repositório |
 | [**rj-energy-datalake**](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake) | Coleta, versionamento e validação de dados oficiais de energia elétrica do Rio de Janeiro |
 | [**localizacao-galpoes-milp**](https://github.com/EstevezCodando/localizacao-galpoes-milp) | Localização de galpões com programação inteira mista e heurísticas, usando dados abertos brasileiros |
 | [**capacidade_produtiva**](https://github.com/EstevezCodando/capacidade_produtiva) | Indicadores e relatórios operacionais com FastAPI, PostgreSQL e TypeScript |

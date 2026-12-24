@@ -8,24 +8,25 @@ I work at TAESA as an AI specialist, applying data and artificial intelligence t
 
 *Ingeniero de software, científico de datos y especialista en IA para el sector eléctrico: integro fuentes, construyo pipelines y convierto datos en análisis para la toma de decisiones.*
 
-> Much of my work is in private repositories. The methods and figures below come from public projects, linked so you can check them.
+> Much of my work is in private repositories. The linked examples below come from public projects.
 
 ## How I work in each area
 
 ### RAG and information retrieval
 
-I build question-answering systems over documents in Portuguese: regulations, official acts and reports. Every technique is compared with a simple baseline before it is adopted. Figures come from a [benchmark of 931 acts issued by ANEEL](https://github.com/EstevezCodando/rag_cookbook-ptbr), the Brazilian electricity regulator; *hit@1* is the share of questions where the right document comes first.
+I build question-answering systems over technical and regulatory documents in Portuguese. Every technique is compared with a simple baseline before it is adopted.
 
-| Stage | How I do it | What I measured |
+| Stage | How I do it | Why |
 |---|---|---|
-| **Chunking** | By legal structure (article, paragraph, item), repeating the parent clause in each chunk | hit@1 from 0.38 to 0.52 compared with fixed 200-word blocks |
-| **Hybrid search** | BM25 for numbers and acronyms, multilingual embeddings (E5, Cohere) for meaning, fused with RRF | Giving embeddings more weight lowered hit@10 on this corpus |
-| **Reranking** | Cross-encoders (mMiniLM, BGE-reranker-v2-m3) over the top 20 candidates | hit@1 from 0.38 to 0.53 with short questions; with long queries, mMiniLM made results worse |
-| **Query expansion** | HyDE and multi-query, only when a test justifies them | HyDE cut embedding search from 0.38 to 0.27: it made up deadlines and values |
-| **Regulation graph** | Amendment and repeal links extracted by rules, with no LLM | "Which act amended X?": from 56% to 71% correct |
-| **Cited answers** | Mandatory verbatim quotes, checked by code, and refusal when there is no support | Answers with a verbatim quote went from 10% to 72%, with no detectable loss of accuracy |
+| **Chunking** | By document structure (section, article, paragraph), repeating the parent context in each chunk | A chunk has to make sense on its own |
+| **Hybrid search** | BM25 and multilingual embeddings (E5, Cohere), fused with RRF | BM25 finds numbers and acronyms; embeddings find meaning |
+| **Reranking** | Cross-encoders (mMiniLM, BGE-reranker-v2-m3) over the top candidates | Reorders more precisely, but the effect depends on the type of question and has to be measured |
+| **Query expansion** | HyDE and multi-query, only when a test justifies them | The hypothetical text can make up details and mislead the search |
+| **Document graph** | Amendment, repeal and reference links, extracted by rules | Answers questions that connect documents, such as "what changed this text?" |
+| **Current version** | Date and status metadata in each chunk | Avoids answering from text that has been replaced |
+| **Cited answers** | Verbatim quotes checked by code, and refusal when there is no support | The answer can be verified at the source |
 
-**Diagnosis:** with the right document among the five retrieved chunks, 82% of answers were correct; without it, 15%. That is why I optimize retrieval before changing the model.
+**Diagnosis:** I separate retrieval failures from generation failures. If the right passage never reaches the model, changing the model does not help.
 
 ### Agents, context and database queries
 
@@ -33,19 +34,19 @@ I build question-answering systems over documents in Portuguese: regulations, of
 - **Numbers from SQL:** the model writes the query and the server runs it in read-only mode. Calculations and conversions stay in SQL, not in generated text.
 - **Context engineering:** the model receives the official data dictionary, the business rules and only the tables and passages it needs.
 - **Security:** collected content is treated as data, never as instructions, to contain prompt injection.
-- **RAG or fine-tuning:** I use RAG for knowledge that changes. In the regulations I analyzed, about 31% of passages were already superseded or repealed, and a model tuned on them would learn rules that no longer apply. Fine-tuning makes sense for stable skills, such as classification and field extraction.
+- **RAG or fine-tuning:** I use RAG for knowledge that changes and needs a source. Fine-tuning makes sense for stable skills, such as classification, field extraction and following a format.
 
 ### AI evaluation
 
 - **Metrics per stage:** hit@k, MRR and nDCG for retrieval; correctness, refusal and citation fidelity for answers.
-- **Honest uncertainty:** chunks from the same document are not independent. In [a study of ANEEL acts and TAESA reports](https://github.com/EstevezCodando/Chunking-proof-LLM), 95% intervals that ignored this contained the true value only 25% to 60% of the time. I resample by document and compare systems on the same questions.
+- **Honest uncertainty:** chunks from the same document are not independent, and ignoring this makes confidence intervals too narrow. I resample by document and compare systems on the same questions.
 - **Regression:** corrected errors with a known answer become permanent test cases.
 
 ### Data engineering
 
 - **Layers:** immutable raw data, cleaned data and data ready for use (bronze, silver and gold). A version is promoted only if it passes every critical check; if it fails, it goes to quarantine and the previous one stays active.
 - **Incremental collection:** SHA-256 hashes and a version manifest show what changed. Failures are retried with backoff, and one source being down does not stop the others.
-- **Quality checks with physical meaning:** in the [Rio de Janeiro energy data lake](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake), the grid operator's API published zero for intervals not yet consolidated, turning a 6,300 MW hour into 3,100 MW. Zero is now treated as missing, with a regression test.
+- **Quality checks with physical meaning:** an API published zero for intervals not yet consolidated, which halved the average for the latest hour. Zero is now treated as missing, with a regression test.
 - **Storage and queries:** compressed Parquet, partitioned by year and queried with DuckDB directly on S3. In FlexIA, 8.9 GB became 2.95 GB, with 415 million records; 3.7 GB were duplicate files.
 
 ### Data science and optimization
@@ -88,7 +89,6 @@ I build question-answering systems over documents in Portuguese: regulations, of
 |---|---|
 | [**Cavuca**](https://github.com/EstevezCodando/Cavuca) | Python library for web data extraction, crawlers and an MCP server for AI clients. Built on [Scrapling](https://github.com/D4Vinci/Scrapling); I added schema-based extraction with field validation, retries for transient failures and Portuguese documentation |
 | [**data-science-field-guide**](https://github.com/EstevezCodando/data-science-field-guide) [![CI](https://github.com/EstevezCodando/data-science-field-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/data-science-field-guide/actions/workflows/ci.yml) | Data science decisions organized by problem, from data cleaning and metrics to leakage and spatial validation. Each guide has an experiment anyone can run, tested in CI. In English and Portuguese |
-| [**rag_cookbook-ptbr**](https://github.com/EstevezCodando/rag_cookbook-ptbr) | RAG guide in Portuguese with a benchmark on ANEEL acts: chunking, hybrid search, reranking, graphs, citation and evaluation with confidence intervals. Part of the content adapts third-party material, credited in the repository |
 | [**rj-energy-datalake**](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake) | Collection, versioning and validation of official electricity data for Rio de Janeiro |
 | [**localizacao-galpoes-milp**](https://github.com/EstevezCodando/localizacao-galpoes-milp) | Warehouse location with mixed-integer programming and heuristics, using Brazilian open data |
 | [**capacidade_produtiva**](https://github.com/EstevezCodando/capacidade_produtiva) | Operational KPIs and reports with FastAPI, PostgreSQL and TypeScript |
