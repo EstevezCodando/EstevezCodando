@@ -1,13 +1,28 @@
 # Jean Estevez
 
-**Engenheiro de Software · Backend, Engenharia de Dados e Sistemas Geoespaciais**
+**Engenheiro e Cientista de Dados · Engenharia de Software e Sistemas Geoespaciais**
 
 [English](README.md) · [LinkedIn](https://www.linkedin.com/in/alvarezj)
 
-Físico e engenheiro de software. Construo serviços de backend, pipelines de dados e sistemas geoespaciais.
-Disponível para vagas em Backend, Engenharia de Dados e GovTech.
+Atuo em todo o ciclo de vida dos dados, da ingestão das fontes brutas à explicação do que os números significam para uma decisão. A formação em física orienta a análise, e a engenharia de software orienta as pipelines.
+
+Disponível para vagas em Engenharia de Dados, Ciência de Dados, Backend e GovTech.
 
 > Boa parte do meu trabalho está em repositórios privados. O código público aqui é só uma parte.
+
+## O que eu faço
+
+**Engenharia de dados**
+- **Ingestão:** coleto dados de fontes múltiplas e heterogêneas, como APIs, bancos de dados, arquivos, documentos e páginas web.
+- **Modelagem e transformação:** limpo, padronizo e estruturo dados brutos em bases prontas para análise.
+- **Orquestração de pipelines:** organizo pipelines ETL/ELT com agendamento, validação da qualidade dos dados e rastreabilidade até a fonte (*data lineage*).
+
+**Ciência de dados**
+- **Análise exploratória e estatística:** busco padrões, sazonalidade, valores atípicos e relações entre variáveis.
+- **Tendências e variações:** explico o que mudou, quando mudou e quais fatores ajudam a explicar a mudança.
+- **Data storytelling:** transformo resultados em insights claros, com fontes e limitações declaradas, para apoiar decisões.
+
+**Nuvem e ambiente local:** opero essas cargas no Google Cloud Platform (GCP) e em ambiente local com Docker.
 
 ## Tecnologias
 
@@ -16,10 +31,10 @@ Disponível para vagas em Backend, Engenharia de Dados e GovTech.
 | **Linguagens** | Java, Python, SQL, TypeScript |
 | **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |
 | **Mensageria** | Apache Kafka, RabbitMQ, Transactional Outbox, retry e dead-letter topics |
-| **Dados** | PostgreSQL, PostGIS, DuckDB, Parquet, pipelines ETL, Flyway, Alembic |
+| **Engenharia de dados** | PostgreSQL, PostGIS, DuckDB, Parquet, pipelines ETL/ELT, data lakes |
 | **Geoespacial** | QGIS, plugins para QGIS, regras espaciais, validação topológica |
-| **Otimização e ML** | OR-Tools, HiGHS, scikit-learn |
-| **DevOps e nuvem** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud, Linux |
+| **Ciência de dados** | Jupyter, scikit-learn, classificação, clusterização, feature engineering, OR-Tools |
+| **DevOps e nuvem** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Observabilidade** | Grafana, Loki, Jaeger, Zipkin, ELK |
 
 ## Projetos selecionados

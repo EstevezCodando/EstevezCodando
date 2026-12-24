@@ -1,15 +1,30 @@
 # Jean Estevez
 
-**Software Engineer · Backend, Data Engineering and Geospatial Systems**
+**Data Engineer and Data Scientist · Software Engineering and Geospatial Systems**
 
 [Português](README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/alvarezj)
 
-Physicist and software engineer. I build backend services, data pipelines and geospatial systems.
-Available for Backend, Data Engineering and GovTech roles.
+I work across the full data lifecycle, from ingesting raw sources to explaining what the numbers mean for a decision. My background in physics shapes the analysis, and my background in software engineering shapes the pipelines.
 
-*Ingeniero de software especializado en backend, procesamiento de datos y sistemas geoespaciales.*
+Available for Data Engineering, Data Science, Backend and GovTech roles.
+
+*Ingeniero y científico de datos: integro fuentes, construyo pipelines y convierto datos en análisis para la toma de decisiones.*
 
 > Much of my work is in private repositories, so the public code here is only part of it.
+
+## What I do
+
+**Data engineering**
+- **Ingestion:** I collect data from multiple, heterogeneous sources, such as APIs, databases, files, documents and web pages.
+- **Modeling and transformation:** I clean, standardize and structure raw data into analysis-ready datasets.
+- **Pipeline orchestration:** I organize ETL/ELT pipelines with scheduling, data quality checks and lineage back to the source.
+
+**Data science**
+- **Exploratory and statistical analysis:** I look for patterns, seasonality, outliers and relationships between variables.
+- **Trends and variations:** I explain what changed, when it changed and which factors help explain it.
+- **Data storytelling:** I turn results into clear insights, with sources and limitations stated, to support decisions.
+
+**Cloud and local:** I run these workloads on Google Cloud Platform (GCP) and in local environments with Docker.
 
 ## Technologies
 
@@ -18,10 +33,10 @@ Available for Backend, Data Engineering and GovTech roles.
 | **Languages** | Java, Python, SQL, TypeScript |
 | **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |
 | **Messaging** | Apache Kafka, RabbitMQ, Transactional Outbox, retry and dead-letter topics |
-| **Data** | PostgreSQL, PostGIS, DuckDB, Parquet, ETL pipelines, Flyway, Alembic |
+| **Data engineering** | PostgreSQL, PostGIS, DuckDB, Parquet, ETL/ELT pipelines, data lakes |
 | **Geospatial** | QGIS, QGIS plugins, spatial rules, topological validation |
-| **Optimization and ML** | OR-Tools, HiGHS, scikit-learn |
-| **DevOps and cloud** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud, Linux |
+| **Data science** | Jupyter, scikit-learn, classification, clustering, feature engineering, OR-Tools |
+| **DevOps and cloud** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Observability** | Grafana, Loki, Jaeger, Zipkin, ELK |
 
 ## Selected projects
