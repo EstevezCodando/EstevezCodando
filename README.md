@@ -1,14 +1,12 @@
 # Jean Estevez
 
-**Data Engineer and Data Scientist · Software Engineering and Geospatial Systems**
+**Software Engineer and Data Scientist · AI Specialist at TAESA**
 
 [Português](README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/alvarezj)
 
-I work across the full data lifecycle, from ingesting raw sources to explaining what the numbers mean for a decision. My background in physics shapes the analysis, and my background in software engineering shapes the pipelines.
+I currently work at TAESA as an AI specialist, applying data and artificial intelligence to the Brazilian power sector. I cover the full data lifecycle, from ingesting raw sources to explaining what the numbers mean for a decision. My background in physics shapes the analysis, and my background in software engineering shapes the pipelines.
 
-Available for Data Engineering, Data Science, Backend and GovTech roles.
-
-*Ingeniero y científico de datos: integro fuentes, construyo pipelines y convierto datos en análisis para la toma de decisiones.*
+*Ingeniero de software, científico de datos y especialista en IA para el sector eléctrico: integro fuentes, construyo pipelines y convierto datos en análisis para la toma de decisiones.*
 
 > Much of my work is in private repositories, so the public code here is only part of it.
 
@@ -24,6 +22,9 @@ Available for Data Engineering, Data Science, Backend and GovTech roles.
 - **Trends and variations:** I explain what changed, when it changed and which factors help explain it.
 - **Data storytelling:** I turn results into clear insights, with sources and limitations stated, to support decisions.
 
+**Artificial intelligence**
+- **AI for the power sector:** I apply AI to power sector data and documents, keeping answers traceable to their sources.
+
 **Cloud and local:** I run these workloads on Google Cloud Platform (GCP) and in local environments with Docker.
 
 ## Technologies
@@ -33,6 +34,7 @@ Available for Data Engineering, Data Science, Backend and GovTech roles.
 | **Languages** | Python, SQL, Java, TypeScript |
 | **Data engineering** | PostgreSQL, PostGIS, DuckDB, Parquet, ETL/ELT pipelines, data lakes |
 | **Data science** | Jupyter, scikit-learn, classification, clustering, feature engineering, OR-Tools |
+| **Artificial intelligence** | LLM agents with tool use, retrieval-augmented generation (RAG), Amazon Bedrock |
 | **Geospatial** | QGIS, QGIS plugins, spatial rules, topological validation |
 | **DevOps and cloud** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |

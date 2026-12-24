@@ -1,12 +1,10 @@
 # Jean Estevez
 
-**Engenheiro e Cientista de Dados · Engenharia de Software e Sistemas Geoespaciais**
+**Engenheiro de Software e Cientista de Dados · Especialista em IA na TAESA**
 
 [English](README.md) · [LinkedIn](https://www.linkedin.com/in/alvarezj)
 
-Atuo em todo o ciclo de vida dos dados, da ingestão das fontes brutas à explicação do que os números significam para uma decisão. A formação em física orienta a análise, e a engenharia de software orienta as pipelines.
-
-Disponível para vagas em Engenharia de Dados, Ciência de Dados, Backend e GovTech.
+Atualmente trabalho na TAESA como especialista em IA, aplicando dados e inteligência artificial ao setor elétrico nacional. Atuo em todo o ciclo de vida dos dados, da ingestão das fontes brutas à explicação do que os números significam para uma decisão. A formação em física orienta a análise, e a engenharia de software orienta as pipelines.
 
 > Boa parte do meu trabalho está em repositórios privados. O código público aqui é só uma parte.
 
@@ -22,6 +20,9 @@ Disponível para vagas em Engenharia de Dados, Ciência de Dados, Backend e GovT
 - **Tendências e variações:** explico o que mudou, quando mudou e quais fatores ajudam a explicar a mudança.
 - **Data storytelling:** transformo resultados em insights claros, com fontes e limitações declaradas, para apoiar decisões.
 
+**Inteligência artificial**
+- **IA para o setor elétrico:** aplico IA a dados e documentos do setor, com respostas rastreáveis até a fonte.
+
 **Nuvem e ambiente local:** opero essas cargas no Google Cloud Platform (GCP) e em ambiente local com Docker.
 
 ## Tecnologias
@@ -31,6 +32,7 @@ Disponível para vagas em Engenharia de Dados, Ciência de Dados, Backend e GovT
 | **Linguagens** | Python, SQL, Java, TypeScript |
 | **Engenharia de dados** | PostgreSQL, PostGIS, DuckDB, Parquet, pipelines ETL/ELT, data lakes |
 | **Ciência de dados** | Jupyter, scikit-learn, classificação, clusterização, feature engineering, OR-Tools |
+| **Inteligência artificial** | Agentes com LLM e uso de ferramentas, geração aumentada por recuperação (RAG), Amazon Bedrock |
 | **Geoespacial** | QGIS, plugins para QGIS, regras espaciais, validação topológica |
 | **DevOps e nuvem** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |
