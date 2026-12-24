@@ -48,12 +48,13 @@ Projeto sistemas de IA para dados e documentos do setor elétrico, com foco em p
 
 | Projeto | O que mostra |
 |---|---|
-| [**FlexIA**](https://github.com/EstevezCodando/FlexIA) | Projeto de hackathon: assistente em chat para o setor elétrico que responde com fontes, sobre um data lake de cerca de 415 milhões de registros |
+| [**Cavuca**](https://github.com/EstevezCodando/Cavuca) | Biblioteca Python para extração de dados da web, crawlers e servidor MCP para clientes de IA. Construída sobre o [Scrapling](https://github.com/D4Vinci/Scrapling); acrescentei extração por esquema com validação de campos, novas tentativas em falhas temporárias e documentação em português |
 | [**rj-energy-datalake**](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake) | Coleta, versionamento e validação de dados oficiais de energia elétrica do Rio de Janeiro |
 | [**localizacao-galpoes-milp**](https://github.com/EstevezCodando/localizacao-galpoes-milp) | Localização de galpões com programação inteira mista e heurísticas, usando dados abertos brasileiros |
 | [**capacidade_produtiva**](https://github.com/EstevezCodando/capacidade_produtiva) | Indicadores e relatórios operacionais com FastAPI, PostgreSQL e TypeScript |
 | [**GestarAfeto**](https://github.com/EstevezCodando/GestarAfeto) [![CI](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml) | Acompanhamento pré-natal com Spring Boot e React: microsserviço próprio de alertas, eventos no RabbitMQ, Kubernetes, logs e traces |
 | [**CinePass**](https://github.com/EstevezCodando/CinePass) [![CI](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml) | Microsserviços orientados a eventos, a partir de um projeto-base de curso: Kafka, Transactional Outbox, consumidores idempotentes, rastreamento distribuído |
+| [**FlexIA**](https://github.com/EstevezCodando/FlexIA) | Projeto de hackathon: assistente em chat para o setor elétrico que responde com fontes, sobre um data lake de cerca de 415 milhões de registros |
 
 ## Como trabalho no GitHub
 
