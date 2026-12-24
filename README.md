@@ -30,25 +30,25 @@ Available for Data Engineering, Data Science, Backend and GovTech roles.
 
 | Area | Tools |
 |---|---|
-| **Languages** | Java, Python, SQL, TypeScript |
+| **Languages** | Python, SQL, Java, TypeScript |
+| **Data engineering** | PostgreSQL, PostGIS, DuckDB, Parquet, ETL/ELT pipelines, data lakes |
+| **Data science** | Jupyter, scikit-learn, classification, clustering, feature engineering, OR-Tools |
+| **Geospatial** | QGIS, QGIS plugins, spatial rules, topological validation |
+| **DevOps and cloud** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |
 | **Messaging** | Apache Kafka, RabbitMQ, Transactional Outbox, retry and dead-letter topics |
-| **Data engineering** | PostgreSQL, PostGIS, DuckDB, Parquet, ETL/ELT pipelines, data lakes |
-| **Geospatial** | QGIS, QGIS plugins, spatial rules, topological validation |
-| **Data science** | Jupyter, scikit-learn, classification, clustering, feature engineering, OR-Tools |
-| **DevOps and cloud** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Observability** | Grafana, Loki, Jaeger, Zipkin, ELK |
 
 ## Selected projects
 
 | Project | What it shows |
 |---|---|
-| [**GestarAfeto**](https://github.com/EstevezCodando/GestarAfeto) [![CI](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml) | Prenatal care tracking with Spring Boot and React: a separate alerts microservice, RabbitMQ events, Kubernetes, logs and traces |
-| [**CinePass**](https://github.com/EstevezCodando/CinePass) [![CI](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml) | Event-driven microservices built on a course base project: Kafka, Transactional Outbox, idempotent consumers, distributed tracing |
 | [**FlexIA**](https://github.com/EstevezCodando/FlexIA) | Hackathon project: a chat assistant for the Brazilian power sector that answers with sources, over a data lake of about 415 million records |
 | [**rj-energy-datalake**](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake) | Collection, versioning and validation of official electricity data for Rio de Janeiro |
 | [**localizacao-galpoes-milp**](https://github.com/EstevezCodando/localizacao-galpoes-milp) | Warehouse location with mixed-integer programming and heuristics, using Brazilian open data |
 | [**capacidade_produtiva**](https://github.com/EstevezCodando/capacidade_produtiva) | Operational KPIs and reports with FastAPI, PostgreSQL and TypeScript |
+| [**GestarAfeto**](https://github.com/EstevezCodando/GestarAfeto) [![CI](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml) | Prenatal care tracking with Spring Boot and React: a separate alerts microservice, RabbitMQ events, Kubernetes, logs and traces |
+| [**CinePass**](https://github.com/EstevezCodando/CinePass) [![CI](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml) | Event-driven microservices built on a course base project: Kafka, Transactional Outbox, idempotent consumers, distributed tracing |
 
 ## How I work on GitHub
 

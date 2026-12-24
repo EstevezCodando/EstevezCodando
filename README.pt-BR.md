@@ -28,25 +28,25 @@ Disponível para vagas em Engenharia de Dados, Ciência de Dados, Backend e GovT
 
 | Área | Ferramentas |
 |---|---|
-| **Linguagens** | Java, Python, SQL, TypeScript |
+| **Linguagens** | Python, SQL, Java, TypeScript |
+| **Engenharia de dados** | PostgreSQL, PostGIS, DuckDB, Parquet, pipelines ETL/ELT, data lakes |
+| **Ciência de dados** | Jupyter, scikit-learn, classificação, clusterização, feature engineering, OR-Tools |
+| **Geoespacial** | QGIS, plugins para QGIS, regras espaciais, validação topológica |
+| **DevOps e nuvem** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |
 | **Mensageria** | Apache Kafka, RabbitMQ, Transactional Outbox, retry e dead-letter topics |
-| **Engenharia de dados** | PostgreSQL, PostGIS, DuckDB, Parquet, pipelines ETL/ELT, data lakes |
-| **Geoespacial** | QGIS, plugins para QGIS, regras espaciais, validação topológica |
-| **Ciência de dados** | Jupyter, scikit-learn, classificação, clusterização, feature engineering, OR-Tools |
-| **DevOps e nuvem** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud Platform (GCP), Linux |
 | **Observabilidade** | Grafana, Loki, Jaeger, Zipkin, ELK |
 
 ## Projetos selecionados
 
 | Projeto | O que mostra |
 |---|---|
-| [**GestarAfeto**](https://github.com/EstevezCodando/GestarAfeto) [![CI](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml) | Acompanhamento pré-natal com Spring Boot e React: microsserviço próprio de alertas, eventos no RabbitMQ, Kubernetes, logs e traces |
-| [**CinePass**](https://github.com/EstevezCodando/CinePass) [![CI](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml) | Microsserviços orientados a eventos, a partir de um projeto-base de curso: Kafka, Transactional Outbox, consumidores idempotentes, rastreamento distribuído |
 | [**FlexIA**](https://github.com/EstevezCodando/FlexIA) | Projeto de hackathon: assistente em chat para o setor elétrico que responde com fontes, sobre um data lake de cerca de 415 milhões de registros |
 | [**rj-energy-datalake**](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake) | Coleta, versionamento e validação de dados oficiais de energia elétrica do Rio de Janeiro |
 | [**localizacao-galpoes-milp**](https://github.com/EstevezCodando/localizacao-galpoes-milp) | Localização de galpões com programação inteira mista e heurísticas, usando dados abertos brasileiros |
 | [**capacidade_produtiva**](https://github.com/EstevezCodando/capacidade_produtiva) | Indicadores e relatórios operacionais com FastAPI, PostgreSQL e TypeScript |
+| [**GestarAfeto**](https://github.com/EstevezCodando/GestarAfeto) [![CI](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml) | Acompanhamento pré-natal com Spring Boot e React: microsserviço próprio de alertas, eventos no RabbitMQ, Kubernetes, logs e traces |
+| [**CinePass**](https://github.com/EstevezCodando/CinePass) [![CI](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml) | Microsserviços orientados a eventos, a partir de um projeto-base de curso: Kafka, Transactional Outbox, consumidores idempotentes, rastreamento distribuído |
 
 ## Como trabalho no GitHub
 
