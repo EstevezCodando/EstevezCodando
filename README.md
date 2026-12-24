@@ -1,35 +1,49 @@
 # Jean Estevez
 
-Software Engineer focused on backend systems, data pipelines and geospatial solutions.  
+**Software Engineer · Backend, Data Engineering and Geospatial Systems**
+
+[Português](README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/alvarezj)
+
+Physicist and software engineer. I build backend services, data pipelines and geospatial systems.
 Available for Backend, Data Engineering and GovTech roles.
 
-I design and implement production-oriented software with emphasis on reliability, scalability and clear architecture.  
-My work combines backend development, data processing and spatial systems, with hands-on experience in real-world, non-academic projects.
+*Ingeniero de software especializado en backend, procesamiento de datos y sistemas geoespaciales.*
 
-Ingeniero de software especializado en backend, procesamiento de datos y sistemas geoespaciales.  
-Trabajo en soluciones orientadas a producción, con foco en arquitectura, automatización y calidad técnica.
+> Much of my work is in private repositories, so the public code here is only part of it.
 
----
+## Technologies
 
-## Technical Profile
+| Area | Tools |
+|---|---|
+| **Languages** | Java, Python, SQL, TypeScript |
+| **Backend** | Spring Boot, Spring Cloud, FastAPI, REST, OpenAPI |
+| **Messaging** | Apache Kafka, RabbitMQ, Transactional Outbox, retry and dead-letter topics |
+| **Data** | PostgreSQL, PostGIS, DuckDB, Parquet, ETL pipelines, Flyway, Alembic |
+| **Geospatial** | QGIS, QGIS plugins, spatial rules, topological validation |
+| **Optimization and ML** | OR-Tools, HiGHS, scikit-learn |
+| **DevOps and cloud** | Docker, Kubernetes, GitHub Actions, Terraform, Google Cloud, Linux |
+| **Observability** | Grafana, Loki, Jaeger, Zipkin, ELK |
 
-**Programming Languages**  
-Java, Python, SQL
+## Selected projects
 
-**Backend & APIs**  
-Spring Boot, REST APIs, OpenAPI/Swagger, input validation, structured logging
+| Project | What it shows |
+|---|---|
+| [**GestarAfeto**](https://github.com/EstevezCodando/GestarAfeto) [![CI](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/GestarAfeto/actions/workflows/ci.yml) | Prenatal care tracking with Spring Boot and React: a separate alerts microservice, RabbitMQ events, Kubernetes, logs and traces |
+| [**CinePass**](https://github.com/EstevezCodando/CinePass) [![CI](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml/badge.svg)](https://github.com/EstevezCodando/CinePass/actions/workflows/ci.yml) | Event-driven microservices built on a course base project: Kafka, Transactional Outbox, idempotent consumers, distributed tracing |
+| [**FlexIA**](https://github.com/EstevezCodando/FlexIA) | Hackathon project: a chat assistant for the Brazilian power sector that answers with sources, over a data lake of about 415 million records |
+| [**rj-energy-datalake**](https://github.com/EstevezCodando/EstevezCodando-rj-energy-datalake) | Collection, versioning and validation of official electricity data for Rio de Janeiro |
+| [**localizacao-galpoes-milp**](https://github.com/EstevezCodando/localizacao-galpoes-milp) | Warehouse location with mixed-integer programming and heuristics, using Brazilian open data |
+| [**capacidade_produtiva**](https://github.com/EstevezCodando/capacidade_produtiva) | Operational KPIs and reports with FastAPI, PostgreSQL and TypeScript |
 
-**Data & Databases**  
-PostgreSQL, PostGIS, relational modeling, ETL pipelines, query optimization
+## How I work on GitHub
 
-**Geospatial Systems**  
-QGIS, QGIS plugin development, spatial rules, topological validation
+- **Planning:** issues to record the work, branches to isolate it and pull requests to bring it back.
+- **Commits:** descriptive messages, with [Conventional Commits](https://www.conventionalcommits.org/) (`feat`, `fix`, `refactor`, `docs`) in several projects.
+- **Pull requests and merges:** changes grouped by purpose, with automated checks in projects that have CI.
+- **Quality:** automated tests, static analysis with `ruff` and `mypy --strict`, and minimum coverage where the project calls for it.
+- **Security:** secret scanning, dependency updates, and credentials kept out of the code.
+- **Documentation:** setup steps, architecture diagrams and known limitations.
 
-**DevOps & Environment**  
-Docker, Docker Compose, Git, GitHub Actions, Linux
+A concrete example is the [GestarAfeto pipeline](https://github.com/EstevezCodando/GestarAfeto/blob/HEAD/.github/workflows/ci.yml): secret scan, tests and coverage, type checking, Dockerfile lint, Kubernetes manifest validation, image builds and a trial deployment to a temporary cluster.
 
-
-## Contact
-
-LinkedIn: https://www.linkedin.com/in/alvarezj
-Email: estevezcodando@gmail.com
+As of December 2026, across public and private repositories: **84 pull requests opened, 64 merged, 308 issues created**.
